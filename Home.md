@@ -156,3 +156,9 @@ Eğer terminali Ctrl+S tuşlarına basarak terminali dondurursanız Ctrl+Q tuşl
 Ctrl+A tuşlarıysa sizi satırın başına alırken Ctrl+E ise sizi sona götürür.
 
 Tek bir komutta birden fazla komutu çalıştırabilirsiniz. Bunun için “;” kullanarak onları ayırın. Örneğin Komut1; Komut2; Komut3. Veya && kullanarak ikinci veya üçüncü komutun sadece bir önceki komut başarılı olursa çalışmasını sağlarsınız.
+
+
+history -c #komut geçmiş temizleme
+rm -r "silinecek dosya, klasör adı"
+
+
